@@ -4,10 +4,15 @@
     "exclude": ["dist"],
     "compilerOptions": {
         "jsx": "preserve",
-        "baseUrl": ".",
         "verbatimModuleSyntax": true,
         "paths": {
             "@*": ["src/*"]
         }
-    }
+    },
+    "contentMappers": [
+        {
+            "package": "@astrojs/ts-content-mapper",
+            "extensions": [".astro"]
+        }
+    ]
 }

@@ -10,24 +10,25 @@
         "astro": "astro"
     },
     "dependencies": {
-        "@astrojs/check": "^0.9.10",
-        "@astrojs/svelte": "^9.0.1",
-        "@astrojs/vercel": "^11.0.9",
-        "@libsql/client": "^0.17.4",
-        "@node-rs/argon2": "^2.2.0",
+        "@astrojs/check": "^0.9.12",
+        "@astrojs/svelte": "^9.1.6",
+        "@astrojs/vercel": "^11.0.22",
+        "@libsql/client": "^0.18.0",
+        "@node-rs/argon2": "^2.2.2",
         "@octokit/request": "^10.0.16",
-        "@tailwindcss/vite": "^4.3.3",
-        "astro": "^7.2.10",
-        "svelte": "^5.57.0",
-        "tailwindcss": "^4.3.3"
+        "@tailwindcss/vite": "^4.3.5",
+        "astro": "^7.4.12",
+        "svelte": "^5.57.3",
+        "tailwindcss": "^4.3.5"
     },
     "devDependencies": {
+        "@astrojs/ts-content-mapper": "^0.2.0",
         "@tailwindcss/typography": "^0.5.20",
         "@types/simple-oauth2": "^5.0.8",
-        "prettier": "^3.9.6",
-        "prettier-plugin-astro": "^0.14.1",
+        "prettier": "^3.10.1",
+        "prettier-plugin-astro": "^1.1.2",
         "prettier-plugin-tailwindcss": "^0.8.1",
-        "typescript": "^6.0.3"
+        "typescript": "^7.0.2"
     },
     "packageManager": "pnpm@11.25.0+sha512.5cde925b4f075f725eb71fbae18a42ffe784524789f19b61c731cb8721ec28aaee160e01a8d5af4fedb2a42cdbf300efe23db356b0d4a17b4d63e11f8ab7c956"
 }
